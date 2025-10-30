@@ -1,6 +1,5 @@
 # Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
 
@@ -68,3 +67,20 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+### MY RESEARCH 
+ReactFlow is the main component that renders the flow diagram area — it’s the canvas where your nodes and edges appear.
+Background is a ReactFlow subcomponent that adds a grid pattern behind your flow diagram.
+Controls adds built-in zoom and fit buttons to your React Flow canvas — similar to map controls (zoom in/out, center view).
+
+useNodesState is a custom React hook provided by React Flow to manage and synchronize your node state (positions, selections, etc.) easily.
+
+useEdgesState works the same way as useNodesState, but for edges (the lines that connect nodes).
+
+It helps handle connection updates, deletions, and re-rendering efficiently.
+useReactFlow is a hook that gives you access to the React Flow instance — a controller object that provides functions to:
+ReactFlowProvider is a context provider component that wraps around your entire app (or component tree) when you use hooks like useReactFlow.
+
+####HOW TO START THE PROJECT ####
+cd json-tree-visualizer
+npm run start
